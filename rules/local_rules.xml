@@ -1,0 +1,11 @@
+
+<!-- Custom Windows Defender Malware Detection Rule -->
+
+<group name="windows,windows_defender,custom_malware,">
+  <rule id="100100" level="12">
+    <if_sid>62123</if_sid>
+    <description>Windows Defender: $(win.eventdata.severityName) threat detected - $(win.eventdata.threatName)</description>
+    <options>no_full_log</options>
+    <group>pci_dss_5.1,pci_dss_5.2,pci_dss_10.6.1,pci_dss_11.4,gpg13_4.2,gdpr_IV_35.7.d,hipaa_164.312.b,nist_800_53_SI.3,nist_800_53_AU.6,nist_800_53_SI.4,tsc_A1.2,tsc_CC7.2,tsc_CC7.3,tsc_CC6.1,tsc_CC6.8,</group>
+  </rule>
+</group>

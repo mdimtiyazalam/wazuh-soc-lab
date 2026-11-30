@@ -1,0 +1,19 @@
+
+<!-- Wazuh Manager Active Response Configuration -->
+
+<ossec_config>
+
+  <command>
+    <name>malware-response</name>
+    <executable>malware-response.sh</executable>
+    <timeout_allowed>no</timeout_allowed>
+  </command>
+
+  <active-response>
+    <disabled>no</disabled>
+    <command>malware-response</command>
+    <location>server</location>
+    <rules_id>100100</rules_id>
+  </active-response>
+
+</ossec_config>

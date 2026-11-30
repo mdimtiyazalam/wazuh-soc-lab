@@ -1,0 +1,10 @@
+
+<!-- Wazuh Windows Agent - File Integrity Monitoring -->
+
+<ossec_config>
+  <syscheck>
+    <disabled>no</disabled>
+    <directories realtime="yes">C:\SOC-Lab\FIM-Test</directories>
+    <frequency>43200</frequency>
+  </syscheck>
+</ossec_config>
